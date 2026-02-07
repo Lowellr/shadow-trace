@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shadow Trace - Support</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro', sans-serif;
+            background: #0a0a0a;
+            color: #e0e0e0;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+            color: #fff;
+        }
+        .tagline {
+            color: #666;
+            margin-bottom: 40px;
+            font-size: 0.9rem;
+        }
+        h2 {
+            font-size: 1.1rem;
+            color: #f97316;
+            margin: 32px 0 16px;
+            font-weight: 600;
+        }
+        p, li {
+            color: #999;
+            margin-bottom: 12px;
+        }
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        li::before {
+            content: "—";
+            color: #333;
+            margin-right: 8px;
+        }
+        a {
+            color: #f97316;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .contact {
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid #222;
+        }
+        .footer {
+            margin-top: 48px;
+            color: #444;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>SHADOW TRACE</h1>
+        <p class="tagline">Audio slicer & pattern manipulator for macOS</p>
+
+        <h2>Getting Started</h2>
+        <ul>
+            <li>Load an audio file or record from your microphone</li>
+            <li>Select a mode (Stutter, Reverse, Scatter, Drift, or Degrade)</li>
+            <li>Click Apply to transform your pattern</li>
+            <li>Click any slice to edit its parameters</li>
+            <li>Use Randomize for instant variations</li>
+            <li>Export your creation when you're done</li>
+        </ul>
+
+        <h2>System Requirements</h2>
+        <p>macOS 13.0 (Ventura) or later</p>
+
+        <h2>FAQ</h2>
+        <p><strong>Why can't I hear anything?</strong><br>
+        Make sure you've loaded an audio file and pressed Play. Check that your system audio output is working.</p>
+
+        <p><strong>How do I save my work?</strong><br>
+        Use the Recipe menu to save your current pattern settings. Use Export to render the audio to a file.</p>
+
+        <p><strong>Can I undo changes?</strong><br>
+        Yes! Use Cmd+Z to undo and Cmd+Shift+Z to redo.</p>
+
+        <div class="contact">
+            <h2>Contact Support</h2>
+            <p>Having issues or questions? Open an issue on <a href="https://github.com/lowellr/shadow-trace/issues">GitHub</a> or email <a href="mailto:support@shocklab.com">support@shocklab.com</a>.</p>
+        </div>
+
+        <p class="footer">&copy; 2026 Shocklab. All rights reserved.</p>
+    </div>
+</body>
+</html>
